@@ -1,0 +1,79 @@
+{
+  "announcement": "2026-12-16",
+  "checked_at_utc": "2026-12-16T09:20:28.582Z",
+  "new_count": 977,
+  "selected": [
+    "2612.22969",
+    "2612.23010",
+    "2612.23014",
+    "2612.23239",
+    "2612.23471",
+    "2612.23512",
+    "2612.23601",
+    "2612.23859",
+    "2612.23861",
+    "2612.23880",
+    "2612.23920",
+    "2612.24625",
+    "2612.24730",
+    "2612.24815",
+    "2612.24831",
+    "2612.24836",
+    "2612.24873",
+    "2612.24945",
+    "2612.25069",
+    "2612.25122"
+  ],
+  "other_fulltext_candidates": [
+    {
+      "id": "2612.23076",
+      "title": "Deep Latent State Propagation for Autoregressive Transformers",
+      "decision": "机构未核验，小规模 latent-state 研究。"
+    },
+    {
+      "id": "2612.23287",
+      "title": "Meta-Learning Adaptations for Pretrained Language Models",
+      "decision": "非优先机构，部分结果不及线性对照。"
+    },
+    {
+      "id": "2612.23341",
+      "title": "How Far Must Gradients Travel in Fast-Weight Language Models?",
+      "decision": "机构未核验，fast-weight 梯度截断候选。"
+    },
+    {
+      "id": "2612.23547",
+      "title": "How Far Can Associative Learning Take a Pretrained Language Model?",
+      "decision": "UC Berkeley 强机构候选；目标数量与覆盖取舍，留待专题。"
+    },
+    {
+      "id": "2612.23780",
+      "title": "Reinforced Neural Processes: Learning Memory Policies for Efficient Sequential Prediction",
+      "decision": "MERL/Vanderbilt；NP 记忆策略非 LLM 直接证据。"
+    },
+    {
+      "id": "2612.23799",
+      "title": "In-Context Skill Libraries (ICSL): A Framework Study for Training-Free Skill Learning from Raw Experiences",
+      "decision": "Socialtrait AI，机构优先级较低。"
+    },
+    {
+      "id": "2612.23871",
+      "title": "Which Evicted Tokens Should a Constant-Memory Model Keep? Heavy-Hitter Guarantees for Streaming Attention",
+      "decision": "非优先机构理论候选，留待专题。"
+    },
+    {
+      "id": "2612.24452",
+      "title": "Coupled Weight Decay Inflates Forgetting in Continual Learning",
+      "decision": "独立研究者的优化器遗忘研究，留待专题。"
+    },
+    {
+      "id": "2612.24932",
+      "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+      "decision": "未提供明确机构署名，不凭邮箱猜测。"
+    },
+    {
+      "id": "2612.25108",
+      "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+      "decision": "人大持续模型合并；本次优先 LLM 直接相关工作。"
+    }
+  ]
+}
