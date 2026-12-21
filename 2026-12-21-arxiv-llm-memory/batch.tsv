@@ -1,0 +1,897 @@
+id	title
+2612.29451	Workshop on Efficiency, Longevity, and Circularity for more sustainable cOMputing (WELCom) 2027
+2612.29452	Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning
+2612.29453	Pure threshold words and Ochem's exponential growth conjecture
+2612.29455	Dependencies Discovered During Work: Evidence from Public Jira Histories and a Replay of Declared, Readiness-Aware Development Paths
+2612.29456	Data-Driven Risk Assessment of Software Modifications Using Adaptive Status Scoring
+2612.29460	Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control
+2612.29461	Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets
+2612.29462	When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training
+2612.29463	Android Automotive for Software-Defined Vehicles: An Assessment of Capabilities, Limitations, and Future Directions
+2612.29464	Beyond One-Hot Encoding: Native Potts Discrete Simulated Bifurcation Breaks G-set Max-k-Cut Records
+2612.29465	VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control
+2612.29467	HumAInFlow: A No-Code Tool for Socio-Technical Process Simulation and Fairness Analysis
+2612.29474	The Predicate-Based Formulation for Large-Scale Discrete Quadratic Optimization
+2612.29477	Stacking LLM Inference Optimizations: When Individual Speedups Fail to Combine
+2612.29480	EpiGate: Epistemic Signal Gating via Mutual Cross-Reasoning Graphs for Noisy Embodied Audio-Visual Question Answering
+2612.29481	Developing a Super Intelligence (SI) agent system for NCNR tools and data
+2612.29482	DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling
+2612.29483	Agentic Process Patterns: Teaching Students to Solve Timeless Challenges
+2612.29485	Validating Child Facial Valence in Classroom Video: Temporal Pooling and Interpretable Features
+2612.29486	Power Grid Representation for Large Language Models: A Case Study on Voltage Control
+2612.29487	An AI-Based Virtual Client for Educational Role-Playing in the Training of Online Counselors
+2612.29491	Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training
+2612.29492	Dunnock, an open-source nesting engine for sheet metal
+2612.29493	Predicting Type 2 Diabetes Mellitus Using Machine Learning: A Cross-Dataset Approach Based on Sociodemographic Factors
+2612.29495	TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly
+2612.29497	Targeted Reinforcement Learning via Agentic Programmatic Exploration
+2612.29504	FLiTo: Fast High-Fidelity 3D Generation via Image Supervision
+2612.29510	InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training
+2612.29520	Post-training World Models for Control
+2612.29533	Split Safety for Tabular Data Handling: An Algebra and a Completeness Theorem
+2612.29536	Hyper-Dynamic Robot Manipulation
+2612.29539	STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models
+2612.29546	FlowState: Task-Specific Geometric State for Frugal Optical Flow
+2612.29548	Differential Conformance Testing for Semantic Layer Resolution Across Data Catalogs (lookml-conformance)
+2612.29549	Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation
+2612.29550	A Randomized Subexponential Algorithm for TSP with Arbitrary Real Weights
+2612.29558	ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation
+2612.29563	SNARKUNSAT: Verifiable UNSAT at Scale
+2612.29565	Optimal Non-Adaptive Algorithm for Prophet Secretary
+2612.29566	Specification-Guided Detection of ISA Conformance Bugs in RISC-V Emulators
+2612.29567	TriAD: A Tri-Mode Autoregressive-Diffusion Language Model
+2612.29570	AVMS-Bench: A Dataset and Benchmark for Dispatching Autonomous EV Fleets as Mobile Storage under Lossy Telemetry
+2612.29571	LLMs Judge You Harshly When You Speak Figuratively
+2612.29573	Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series
+2612.29577	Understanding Before Forecasting: Multi-City Urban Dynamics Prediction with Vision-Language Model
+2612.29579	CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks
+2612.29580	Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models
+2612.29581	Consilient persona induction from observed behaviour for user simulation by language models
+2612.29582	MultiProbe: A family-centric multi-role active probing approach for IoT C2 server detection
+2612.29583	Learning from Model Failures Distilled as Executable Visual Programs
+2612.29585	Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?
+2612.29589	ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
+2612.29590	SCHEMA: Hierarchical Reinforcement Learning for Scheduling Under Communication Contention
+2612.29593	Asymptotic Shannon and Rényi entropies of hard random geometric graphs
+2612.29594	A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation
+2612.29596	Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation
+2612.29598	Settlement-Safe Serverless Compute: Verifying Exactly-Once Metering in Dyson, and Where It Still Over-Bills
+2612.29601	Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer
+2612.29604	SliceGaussian: A Two-Phase Gaussian Optimisation Framework for Slice-Based Volumetric Reconstruction in Electron Microscopy
+2612.29610	Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood
+2612.29612	Action-coordinate world models for precise control from offline data
+2612.29614	BDDC for reaction-diffusion equations with complex coefficients
+2612.29615	Selecting Weight Decay Parameters in a Single Pass
+2612.29616	A parallel factored ADI method for Sylvester tensor equations in the tensor-train format
+2612.29621	MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning
+2612.29622	SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation
+2612.29625	Energy--reliability tradeoffs at the limits of CMOS voltage scaling
+2612.29626	GMAtari: An Atari Benchmark With Standardized Interface and Evaluation
+2612.29627	Explicit codes correcting $t$ edits with redundancy coefficient $2t-1$
+2612.29629	Robust Portfolio Optimization under Carbon Intensity Uncertainty: Emissions Attribution and Data Reliability
+2612.29631	Mixing in bipartite graphs
+2612.29633	Healed, but on What? An Empirical Study of Self-Healing Web Locators Across Released Versions of Twenty-One Applications
+2612.29634	ALDTwin - A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing
+2612.29636	DyaGes: A Unified Model for Simultaneous Dyadic Gesture Generation
+2612.29640	An Asymptotic Preserving IMEX Finite Element Method for the Barotropic Euler Equations at All Mach Numbers
+2612.29641	Admissible Over Winning: Rational Reactive Synthesis in Robotics
+2612.29642	Data Efficient Image Synthesis For InfraRed Target Recognition via PCA Back-Projection
+2612.29645	NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use
+2612.29647	Latent Diffusion for Large-Scale 3D Neuro-Oncologic MRI Synthesis
+2612.29648	Agent-based transport model of Switzerland: A fully automated pipeline based on eqasim and MATSim
+2612.29649	Characterizing Constructive Causal Abstraction via Intervention Composition
+2612.29650	On the Maximum Capacity of Coloring Channel Sequences
+2612.29654	Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves
+2612.29655	MARCO: Multi-Agent Research-and-Coding for Algorithm Optimization using External Knowledge
+2612.29656	Physics-Guided Neural Surrogates for Tree-Canopy Electromagnetic Responses in Sub-6 GHz Wireless Ray Tracing
+2612.29660	Uncertainty-Aware Sequential Monte Carlo for Hard-Constrained Diffusion
+2612.29664	Optimum-Path Forest-Guided Initialization for Dynamic Sparse Restricted Boltzmann Machines
+2612.29673	SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference
+2612.29676	Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases
+2612.29677	Detecting Short Induced Paths and Cycles in CONGEST
+2612.29678	Continuous Select-and-Prune Incremental Learning for Encrypted Traffic Classification in Distributed SDN Networks
+2612.29679	RYA: Doubly Oblivious Distributed Data Analytics
+2612.29681	Physical Scaling Laws and System Limits of Modern Micro-Electro-Mechanical Systems (MEMS)
+2612.29683	When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving
+2612.29684	Language Guided Triplet Learning for Personalized Radiation Therapy
+2612.29685	Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics
+2612.29686	ActivationSMC: Sequential Monte Carlo for Optimizing Activation Steering
+2612.29690	Classifying Protein Crystallization Trial Images Using Subordinate Color Channel
+2612.29692	Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement
+2612.29693	Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval
+2612.29694	Feature Codes from Weight Observations
+2612.29697	From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model
+2612.29698	Encoding Move Recommendations using Hanabi Hints
+2612.29700	Hamiltonian space-time finite element discretisations of the Kadomtsev-Petviashvili equation
+2612.29701	Semi-Implicit Belief Approximation with Learned Transport and Reweighting for POMDPs
+2612.29703	KAN Tables for Firmware: When to Replace Lookup Tables of Physics Models
+2612.29704	SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving
+2612.29706	Sublinear Maximal Matching under Node-Congestion
+2612.29707	Rethinking Communication in HPX: Hierarchical Collectives at Scale
+2612.29711	ACS-Boot: Efficient Randomized Smoothing for Robustness Certification on Resource-Constrained Edge Devices
+2612.29714	Delay-Based Detection of Covert Detours for Network Path Validation
+2612.29715	Optimizers through the Lens of Fixed-Point Iterations
+2612.29722	Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation
+2612.29723	Measuring and Mitigating Chain-of-Thought Forgery
+2612.29724	Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy
+2612.29727	Defense Against Latent Adversarial Behaviors In Open-Weight LLMs
+2612.29728	Registration-Based Detection of Craniectomy Defects and Patient-Specific Cranioplasty Implant Design from Pre- and Post-operative CT
+2612.29731	GCSL from Pixels: Geometric Regularization for Navigable Visual Goal Spaces
+2612.29733	Emergent Effects of Misleading Supplier Behaviour in Multi-Agent Systems
+2612.29736	QC PRISM Atlas: Budgeted Active Mapping of Dynamical Regimes and Transition Boundaries
+2612.29737	Generative World Chronology
+2612.29739	Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense
+2612.29741	A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ
+2612.29743	History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models
+2612.29746	JEPath: a world model for first-person navigation
+2612.29747	Delta Steering: Can RLVR Math Reasoning Transfer Across Models?
+2612.29748	MINT: Online Monitoring of Model Internals During Distributed LLM Training
+2612.29749	Consensus via Generating Sets in Multi-Agent Opinion Dynamics under Changing Influence, Bias, and Partial Synchrony
+2612.29750	A Liquid Neural Network That Learns Expectation and Surprise for Fetal Heart Rate Deceleration Detection and Intrapartum Acidemia Prediction
+2612.29751	Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both
+2612.29753	AgentiGrid: Agentic AI for Hardware in the Loop Simulations
+2612.29754	Educators as Evaluators: Designing for Educator-Led Evaluation of GenAI in Education
+2612.29758	Thresholds, Not Normalization: A Homeostatic Spiking Layer at Parity Without the Overhead
+2612.29759	Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm
+2612.29763	Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling
+2612.29764	How Many Adapters Does a Mixture-of-Experts Model Need? Shared Expert Adapters for Efficient Tuning and Multi-Tenant Serving
+2612.29766	Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots
+2612.29767	New Grids Need New Computing to Maintain Reliability and Resiliency
+2612.29769	BOP-Active: Where to look and what to trust in active 6D pose estimation
+2612.29771	DAxSyn: Dependable Approximate Circuit Synthesis by Circuits and Input Co-Evolution
+2612.29774	Machine Learning-Derived Stochastic Quadrature Rules for High-Order, Multidimensional Spaces with Controlled Spatial Bias
+2612.29775	Disproof of Fibonacci-Regularity of the Prefix Palindromic Length of the Fibonacci Word
+2612.29776	Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates
+2612.29779	Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation
+2612.29781	Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets
+2612.29783	Cut Generation with Large Language Models and Formal Verification
+2612.29784	Nearly Tight Bounds for Deterministic Dynamic Dictionaries
+2612.29785	Runtime Performance Introspection for Specialized OS Policies
+2612.29789	DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling
+2612.29792	Refuto: Testing Formalized Mathematics by Interpretation
+2612.29795	Deep Splitting for the Filtering Equations of Regime-Switching Diffusions, with an Application to Power System State Estimation under Hidden Line Outages
+2612.29796	Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning
+2612.29798	Can a Callee Still Detect an AI Caller's Watermark? Speech Watermarks Through Telephony Codecs
+2612.29801	Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection
+2612.29802	Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal
+2612.29803	iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices
+2612.29805	Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code
+2612.29806	DuoGate: Action and Context Control for Reliable Language Agents
+2612.29807	Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks
+2612.29808	PIANO: Path-Integral Adaptive Neural ODEs on Graphs
+2612.29810	Learning-Guided Formal Abstractions for Policy Synthesis in Stochastic Systems
+2612.29811	Encrypted Top-p Sampling: An Output-Distribution Audit and a CKKS Threshold Sampler
+2612.29812	C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind
+2612.29813	QHub : A Cost-Efficient Model Hub for Quantized Models
+2612.29814	Output Feedback Stabilization of Ginzburg-Landau Fields Coupled to a Nondiffusive Gain Reservoir
+2612.29817	Teaching a Language Model to Dose Chemotherapy with Reinforcement Learning
+2612.29818	Limits of Architecture-Level Metrics for Characterizing OS Behavior in SPEC CPU2026 and CPU2017
+2612.29820	GEvol: Graph-Guided Benchmark Evolution for Terminal Agents
+2612.29821	Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice
+2612.29823	Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment
+2612.29826	Coherent but Wrong: Internal Incoherence and Transcript Reliance in Vision-Language Models
+2612.29827	ODADi: Online Detection and Attribution of Forest Disturbances
+2612.29828	Contrastive Robustness for Genome Language Models
+2612.29835	Understanding Edge of Stability in Rank-1 Linear Models for Binary Classification
+2612.29836	Constant Regret in Network Revenue Management with Multinomial Logit Choice
+2612.29837	Advancing Auto-bidding with Theory-Empowered LLMs
+2612.29840	Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction
+2612.29843	Waypoint: Exact Gap-Affine DNA Alignment with a 10$\times$ Median Speedup over BiWFA on a Mixed Long-Read Benchmark
+2612.29844	Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction
+2612.29847	Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models
+2612.29850	ForgeLM: a solver-grounded language model for steel frame design
+2612.29852	From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids
+2612.29853	Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate
+2612.29854	No Expert Left Behind: Calibrating MoE Quantization from the Router Itself
+2612.29855	New classes of n-to-1 mappings over finite fields and their applications in linear codes
+2612.29857	An Efficient Fairness Analysis and Optimization-Aware Heat Stress Risk Forecasting System Using RSDML and EST-SATRON
+2612.29859	Where Concepts Fire: Spatially Grounded Concept Bottleneck Models
+2612.29860	Seeing Through Hands: Robust 3D Signer Face Reconstruction via Synthetic Occlusions and Visibility-Guided Temporal Attention
+2612.29861	Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models
+2612.29864	KDDM:Kuramoto Decision Diffusion Models
+2612.29867	Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models
+2612.29869	DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs
+2612.29870	SampleVGGT: Breaking the Eviction Bias for Accurate and Efficient Long-Horizon Visual Geometry Streaming
+2612.29871	Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints
+2612.29874	Orchelio: Priority-Aware, Prompt-Blind Routing across Local and Commercial LLMs
+2612.29875	Memento: Separating the Object from the Moment in Deformable Digital Twins
+2612.29876	Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead
+2612.29877	PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping
+2612.29878	SPX: Shared-Pole Exponential Operators for GPU-Native Full-Chip Dynamic IR Drop and ECO
+2612.29880	Quality Signal Is Already There: Training-Free Cross-Domain IQA by Amplifying latent Quality Direction in Frozen CLIP
+2612.29882	AnyVIA: A Universal Visible-Infrared Adapter for UAV Perception
+2612.29883	Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models
+2612.29884	Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes
+2612.29886	GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation
+2612.29888	Clustering based Pseudo Labeling Strategy for Class Incremental Unsupervised Domain Adaptation
+2612.29891	Precision and Query Complexity in Approximate Verification
+2612.29893	PIMeval-Area: Compositional Area Modeling for DRAM-Based Processing-in-Memory
+2612.29895	TREFIN: Interpretable Financial Forecasting through Typed State Dynamics
+2612.29898	Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning
+2612.29900	ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency
+2612.29901	Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization
+2612.29902	CloudCover: Enforcement of Multi-Hop Network Connections in Microservice Deployments
+2612.29904	AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents
+2612.29906	The Hub Is Not a Neutral Relay: What Commercial Matter Ecosystems Do With Administrative Authority
+2612.29907	Bounding the Illusion: A Formal and Empirical Account of Precision Inflation, Reproducibility, and Robustness in Provenance-Based Intrusion Detection
+2612.29908	Physics Informed Neural Surrogate of Henon Heiles Dynamics for QKD Assisted Pseudo-Random Number Generation and Its Application to Cross Image Encryption
+2612.29910	EventVLA: Where Actions Meet the World
+2612.29911	Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents
+2612.29912	A Cold-Start, Regime-Aware Workflow for Time-Series Decomposition
+2612.29913	AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators
+2612.29914	ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption
+2612.29915	Weighted k-Server Beyond Uniform Metrics
+2612.29920	Decision-Aware Bayesian Active Learning with Strictly Proper Scores
+2612.29924	From Discovery to Mastery: Reallocating the Replay Budget in Massively Parallel Reinforcement Learning
+2612.29926	Optimal Locally Repairable Codes via Matrix-Product Algebraic-Curve Construction
+2612.29927	Reliability Filters for Context-Free Z-Grammars and Z-Pushdown Automata
+2612.29929	Learning Beyond the Endpoints: Benchmarking and Learning Transition-State-Informed Reaction Representations
+2612.29933	TRIM: Training-Free Retrieval from Intermediate Model States
+2612.29934	AdaBAT: Scene-Adaptive Behavior-Aware Temporal-Visual Modeling for Generalizable Long-Term Viewport Prediction in 360° Videos
+2612.29935	Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage
+2612.29936	General Arithmetic Circuit Lower Bounds for the Nisan-Wigderson Polynomial
+2612.29939	Reducing KV Cache Restoration Stalls in LLM Serving
+2612.29940	Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions
+2612.29946	Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery
+2612.29948	HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems
+2612.29950	Rubric Optimization for LLM-Based Automated Grading with Data Synthesis
+2612.29951	Speckle, Looks, and Coherent Nuisance: The Sample Complexity of Learning from Coherent Wireless Measurements
+2612.29952	EnactPhys: Executing Evolving Physical Processes in Video Diffusion
+2612.29953	The Aggregated Grid Finite Element Method for the Mixed Poisson Problem
+2612.29954	Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge
+2612.29955	Which Answers does Option Rotation fix? Reference-dependent Gains after Medical VLM Fine-tuning
+2612.29956	Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream
+2612.29957	Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation
+2612.29959	CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting
+2612.29960	SpadeTS: Stable Pattern-Guided Delay Estimation for Multivariate Time Series Forecasting
+2612.29962	Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space
+2612.29963	Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection
+2612.29964	Maximum Common Edge Subgraphs of Forests and Graphs of Bounded Width
+2612.29965	Learning under Target-Dependent Erasure: Risk Laws and Shift Propagation in Millimeter-Wave Pose Sensing
+2612.29966	SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models
+2612.29969	MuDS-SCA: Multiclass Decision Support for Satellite Conjunction Avoidance Using Explainability-Focused Machine Learning
+2612.29975	FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine
+2612.29976	OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World
+2612.29977	Masked Video-Action Prediction
+2612.29980	InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
+2612.29982	Evaluating Situated Affordances in Egocentric Video
+2612.29983	Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos
+2612.29984	Is It the Brain or the Scanner? Virtual Rescanning Audits AI-Based Autism Diagnosis Across Hospitals
+2612.29987	ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving
+2612.29992	R3DBridge: Structured-Latent Bridge for 3D Restoration
+2612.29995	FIRE: Failure-Informed REcovery Post-Training for Real-Time Visual Combat
+2612.29998	Spectral Perturbation based Active Learning for Tiny Object Detection
+2612.30000	Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction
+2612.30001	Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry
+2612.30006	VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents
+2612.30009	MoDeFold: Modal-Degradation Joint Unfolding for All-in-One Medical Image Restoration
+2612.30010	RipScape: A Multi-scene Rip Current Dataset with Diverse Environmental Conditions and Scene-invariant Detection
+2612.30011	Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering
+2612.30012	Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning
+2612.30014	DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents
+2612.30016	StreamRefine: Learning When to Stop by Occasionally Continuing in Medical Image Translation
+2612.30017	Operational Experience with Synchrophasor-Based Oscillation Monitoring at RTE France
+2612.30018	AnchorPoint: Approach, Verify, and Commit for Zero-Shot Goal Navigation
+2612.30020	KNIT: Recovering the Passage That Top-k Truncation Cuts
+2612.30021	FutureBench: Temporal Generalization and Encoding Sensitivity in AI-Generated Image Detection
+2612.30022	Short Non-Interactive Proofs for Time-Space Computations
+2612.30024	Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?
+2612.30028	Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence
+2612.30034	Personalized Content Generation as Preference Distribution Completion
+2612.30035	Optimal All-Time Approximation and Width Separation in Fixed ReLU Recurrences
+2612.30036	What a Deepfake Score Does Not Tell You: Same-Source Controls for Face-Forgery and Generated-Video Detectors
+2612.30037	Generalized Hamming Weights of Several Families of Punctured Binary Linear Codes
+2612.30038	I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models
+2612.30043	DiffBench: How Well Do MLLMs Understand Visual Differences?
+2612.30044	How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations
+2612.30045	TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models
+2612.30046	A Steel Torrent in the Renaissance: Learning Empire Development in Balanced Civilization VI
+2612.30048	bpfix-adversarial: scoring eBPF verifier diagnostics against developers' fixes
+2612.30050	Can Visual Prompts Inherit Full Fine-Tuning?
+2612.30051	LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation
+2612.30055	Finite-Time Distributed Circumnavigation with Bearing-Based Control under Limited Target Information
+2612.30057	Accelerating multiple-precision complex LU decomposition with the 2M method on Ozaki scheme II
+2612.30059	Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification
+2612.30061	Transforming the Cloud into a Planet-Scale Computer Without Regional Boundaries
+2612.30063	Adaptive Vibration Suppression in a Soft-Supported Beam Model of Helicopter Airframe Dynamics
+2612.30065	Learn in Space: On-Policy Distillation via Spatial Divergence for Vision-Centric Reasoning
+2612.30068	Bayesian Physics-Informed Neural Networks in Fire Front Prediction
+2612.30069	Beyond Physical Harm: Towards a Conceptual Framework for Holistic Safety for Robots in Dementia Care
+2612.30071	Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction
+2612.30072	Sparsity-Promoting Redistributive Battery Cell Balancing via Model Predictive Control
+2612.30074	ACRL: Structured Multi-Context Reinforcement Learning for Complex Coverage Path Planning
+2612.30076	Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux
+2612.30077	Quantitative Error Estimates for Periodic Large-Box Approximations of Incompressible Navier--Stokes Flows on $\mathbb{R}^3$
+2612.30078	From Search Knobs to Workload Depth: Workload-Calibrated ANNS Evaluation for Cross-Modal Retrieval
+2612.30080	Atomic Authorization for Liquidity Optimization in Cross-Border Mobile Financial Services
+2612.30082	RoLT: Robot Learning with Text
+2612.30083	One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning
+2612.30089	AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents
+2612.30091	When Does Reranking Resolve Conflicts in Conversational Memory?
+2612.30093	When Does Amortized Inference Beat Classical Estimation? A Local-Information Account for Stochastic Differential Equations
+2612.30095	IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory
+2612.30101	LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization
+2612.30102	EviScale: Dynamic Visual Refocusing for Test-Time Scaling in Multimodal Reasoning
+2612.30103	DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction
+2612.30104	Online Graph Classification with One-Bit Feedback: A Graph Convolutional Bandit Approach
+2612.30109	PhysEvent: Learning Physical Dynamics from Privileged Event Observations
+2612.30111	CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting
+2612.30112	PaperContract: Coordinated Paper-to-Video Generation and Localized Revision via a Persistent State
+2612.30115	Why Does Rewriting Pretraining Data Improve Generalization?
+2612.30118	SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation
+2612.30120	When Frozen Foundation Features Help Geometry: Learning Correspondence with No Extra Inference Cost
+2612.30121	A second-order decoupled finite element method for Navier-Stokes with optimal fully discrete error estimates for both velocity and pressure
+2612.30122	An incremental tensor train decomposition for online extended dynamic mode decomposition
+2612.30125	Delegated-Authority Underuse in Large Language Models
+2612.30126	SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow
+2612.30129	Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models
+2612.30130	DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model
+2612.30131	Turning Compact Finite Differences into Tensor-Core Matrix Products
+2612.30132	FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation
+2612.30133	OpenResearchFlow: Collecting Authentic Research Trajectories through Interactive Graph Annotation
+2612.30134	A Unified Random-Utility View of Heterogeneity in Direct Preference Optimization
+2612.30135	Auditing Mathematics Curriculum for AI-Era Scientific Practices: A Generative-AI-Assisted Framework
+2612.30136	Before the Target Is Made: Reducing Mask-Induced Target-Coordinate Mismatch in Time-Series Pretraining
+2612.30140	RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications
+2612.30142	DancingThings: Procedural Data Generation for Optical Flow with Spline-Based Deformation
+2612.30145	NuFormer 2.0: The next generation of finance foundation models
+2612.30146	Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research
+2612.30147	Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning
+2612.30148	Scalable Search Heuristics for Inoculation Prompting
+2612.30152	Generative Routing Networks for Image Tokenization and Generation
+2612.30153	Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents
+2612.30154	Exact Multi-Robot Patrol Scheduling on Trees via a Linear-Time Feasibility Algorithm
+2612.30157	An Information Bottleneck in Pairwise Neural Distance Estimation: From Simulation Success to Biological Data
+2612.30158	Harnessing Frontier Models for Closed-Loop Driving
+2612.30159	BabelFish: Decoupled Transport and Buffering for Full-Duplex Multimodal Serving Over Real WANs
+2612.30161	GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration
+2612.30162	BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?
+2612.30164	DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling
+2612.30167	Not All Attention Weights Interfere Alike: A Role-Aware Analysis of LoRA Merging
+2612.30168	BeliefFlow: Continuous-Time BP-Structured Neural Decoding for LDPC Codes
+2612.30171	D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes
+2612.30173	AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles
+2612.30175	Improved Lower Bounds on Binary Linear Codes via Graded Construction X, Parity Extensions, and Shared-Check Puncturing
+2612.30179	CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence
+2612.30181	MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay
+2612.30183	A Framework Linking Chaos Game Representation (CGR)and k-mer Frequencies of DNA Sequences
+2612.30184	Dendritic gating and persistent activity enable effective local learning in model recurrent networks
+2612.30186	Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts
+2612.30187	VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting
+2612.30189	CareDrive-V2: Single-Trajectory Refinement Across Driving Planners
+2612.30191	AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases
+2612.30194	TraceConf: Visually Traceable and Calibrated Confidence in Multimodal Large Language Models
+2612.30196	Thirty Conjectures in Boolean Function Analysis
+2612.30197	Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs
+2612.30207	Dexterous In-Hand Reorientation via Proprioceptive World Action Model
+2612.30210	Sharing Risk, Not Fate: A Systematization of Knowledge on Shared Risk in Communication Networks
+2612.30211	R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs
+2612.30212	UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation
+2612.30215	WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents
+2612.30217	Bridges to Support: Understanding Practical Opportunities and Boundaries for AI during Mental Health Crisis
+2612.30218	Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness
+2612.30219	Post-Synthesis Clock-Constraint Repair Using an LLM Agent
+2612.30221	FOCO: Test-Time Refinement for PDE Surrogates via Flow Corrector
+2612.30223	LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning
+2612.30224	Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks
+2612.30225	Self-Induced Rectifying for Test-Time Visual Adaptation
+2612.30227	OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification
+2612.30229	The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation
+2612.30232	TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation
+2612.30234	High-Probability Reproducibility of the Stochastic Subgradient Method
+2612.30235	A Minimal Action-Conditioned Energy-Based Predictive Model Learns a Filtering-Sufficient Latent State from a Single Scalar Observation
+2612.30238	BBQ: Regularizing Binary Scalar Quantization via Batch Normalization
+2612.30239	Gaussian Process-based Robust Model Predictive Control with Uncertainty-aware Safe Exploration
+2612.30240	When Debiasing Relocates Shortcuts: Orthogonal Interaction Fine-Tuning for 3D Large Multimodal Models
+2612.30244	DAMG: Difficulty-Aware Model Growth for Efficient Large Language Model Pre-Training
+2612.30245	Convergence Analysis of a Recursive Polynomial Chaos Moment Closure for Stochastic Differential Equations on the Toru
+2612.30247	Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation
+2612.30249	RetainEdit: Learning Where and What Frequency to Reuse in Retinal Lesion Editing
+2612.30253	Causal Subgraph Identification with Minimal Assumptions: A Unified Principle for Graph Generalization
+2612.30254	Parallax: Simulating Organizational AI Adoption Across Many Worlds
+2612.30256	Privacy leakage or distribution shift? Post-hoc Privacy Auditing of foundation models
+2612.30257	STANCE: Contact-Routed World Models for Differentiable Humanoid Control
+2612.30258	Code as Policies via Geometry-Conditioned Branching and Evolution
+2612.30260	KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $β$
+2612.30271	CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies
+2612.30279	Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation
+2612.30283	CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models
+2612.30284	A re-identification layer for long-term camera tracking of group-housed farm animals: towards longitudinal analysis
+2612.30285	Aligning Flow Models with Pairwise Trajectory Optimization
+2612.30286	How Informative Are Distribution-Based Decentralization Metrics? Certificates under Capping and Attribution Uncertainty
+2612.30287	ML-Supported Graphical Continuous Monitoring System for Split Cloud Computing Infrastructure
+2612.30288	Weight Distributions and Generalized Hamming Weights of Two Families of Linear Codes
+2612.30290	A structure-preserving method for weakly anisotropic surface diffusion flow
+2612.30291	Real-time structural response reconstruction via window cached attention and structured state-space layer
+2612.30292	Joint learning of observation weights and directional penalties in physics-guided few-shot regression
+2612.30293	AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?
+2612.30295	Reveris: Adaptive Reference Conditioning for Few-Step Visual Effect Transfer
+2612.30296	Do 3D Molecular Samplers Need a Neural Network Output at Every Step?
+2612.30297	Written Under Policy, Executed Later: Tool-Written Files and What It Takes to Stop Them
+2612.30298	Multi-Agent Tsallis Actor-Critic for Autonomous Vehicle Fleet Coordination on Road Graph Networks
+2612.30300	What Kinds of LinkedIn Posts Get More Reactions? The Person, the Post and the Team at B2B Companies
+2612.30302	Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents
+2612.30304	Convection-diffusion problems with multiple shifts
+2612.30305	Revisiting Point Cloud Representations Across Heterogeneous Sensors
+2612.30306	Optimal sampling recovery of functions of mixed smoothness with Freud weights
+2612.30310	PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models
+2612.30311	Multi-Relational Dependency Recovery via Dual-Level Graph Expansion for Federated Bundle Recommendation
+2612.30312	Guiding ML Research Agents through Effect Prediction and Observation
+2612.30313	Fast Normal Integration for Photometric Stereo Using Coarse-to-Fine Meshing
+2612.30315	MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention
+2612.30317	Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings
+2612.30320	The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models
+2612.30321	Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model
+2612.30322	AutoIR: Auto Research for Image Restoration with LLM Agents
+2612.30324	SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding
+2612.30328	Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators
+2612.30330	xFract: An Agent-Driven Approach for Detecting Pathological Fractures in Paediatric Radiology Reports
+2612.30332	Towards Faithful Benchmarking for On-the-Fly Category Discovery: Semantic Preservation, Online Dynamics and Temporal Auditability
+2612.30334	ForceWorld: A Force World Simulator with Visual and Force Feedback
+2612.30335	slisvg: A Lightweight SVG-Based Visualization Library for Two-Dimensional Scalar and Vector Fields
+2612.30337	Resolving RTA Open Problem #24: LPO and RPO Constraint Satisfiability are Undecidable for Non-Total Precedences
+2612.30338	Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation
+2612.30341	Uninterrupted Retrievals: Depleting Resources in Retrieval-Augmented Generation
+2612.30342	Higher Order Gaussian Splatting
+2612.30343	Factored Q-Chunking
+2612.30344	Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces
+2612.30349	Semantically Grounded Reliability Estimation for Medical Vision-Language Models
+2612.30350	FedTASC: Global VLM Calibration and Tail-Aware Sampling for One-Shot Federated Active Learning
+2612.30352	LCPO: Towards Addressing Reward Degeneration in Direct Preference Optimization
+2612.30355	Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging
+2612.30357	LR-Bench: Diagnosing and Mitigating Left-Right Confusion in MLLMs for Human-Centric Spatial Understanding
+2612.30358	Disentangling Photometric Rendering from Domain Shift in Wireless Capsule Endoscopy Lesion Detection
+2612.30363	EAGLE: Scalable Privacy-Preserving Graph-based Anomaly Detection with Practical Cross-silo Partitioning
+2612.30364	Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing
+2612.30365	Capabilities, Limitations and Validation of Physics-Informed Surrogate Models for Electric Vehicle Powertrains From Component to System Level
+2612.30367	Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings
+2612.30368	Derivative-relaxed Generalized Linear Bandits
+2612.30369	Learning Occlusion-Aware Driving with Self-Play: Seeing Less Does Not Teach More
+2612.30370	Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation
+2612.30372	Numerical Sensitivities for Supersonic Flows Around Blunt Bodies
+2612.30374	COGENT: Co-Evolving a Privileged Information Generator with Student Feedback for On-Policy Self-Distillation
+2612.30378	PTZ Camera-Based UAV Localisation Using Pretrained Siamese Visual Networks and Geometric Modelling
+2612.30379	FaceRoute: Reweighting Reference Access for Multi-Person Identity Preservation
+2612.30380	Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models
+2612.30383	Finite Element Approximation of the Hardy Constant: the critical case
+2612.30384	MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks
+2612.30388	SnapWeave: Cross-Snapshot Page Sharing for Agent Sandboxes
+2612.30389	Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation
+2612.30390	PRISM: Progressive Initial Noise Optimization on a Spherical Manifold for Training-free Inpainting
+2612.30395	ViPAIR: Reading Between Views for Attribute-Object Assignment
+2612.30397	Academic Inbreeding: Does it boost or hinder performance in the Austrian Research System?
+2612.30398	Dynamic Adverse Weather Video Restoration with Event-Based Disturbance-Aware Mask
+2612.30399	Degree-Corrected Motif Closure for Graph Contrastive Recommendation
+2612.30400	CueMem: Discovering Shared Visual Cues in Large Image Collections
+2612.30403	The Cost of Symmetry: Universality and Hardness for Permutation-Invariant Neural Networks
+2612.30404	CueKernel: Ahead-of-Time Scheduling for Real-Time Action-Conditioned World Models
+2612.30409	One Lesion, Many Views: Disentangled Vision-Language Pretraining for Multi-Dimensional Lesion Understanding
+2612.30413	Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents
+2612.30414	Curriculum scheduled multi objective reinforcement learning with physical plausibility terms for structure based ligand design
+2612.30415	From Generalization to Memorization: Training Regimes of Diffusion Models for Scientific Datasets
+2612.30417	DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models
+2612.30418	Beyond Physical Feasibility: Choquet-Calibrated Behavioral Admissibility for Constrained Diffusion Planning
+2612.30423	Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search
+2612.30426	The Illusion of Visual Erasure: An Empirical Security Analysis of Image, Document, and Container Redaction Failures, and a Formal Framework for Safe Redaction
+2612.30427	S2Bench: Evaluating Large Language Models for Survey-Grounded Social Simulation
+2612.30428	Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing
+2612.30433	VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding
+2612.30435	Cross Encoders for Natural Logic: Data and Models
+2612.30436	HeyCine: Language-Directed Embodied Cinematography via Progress-Grounded Relational Control
+2612.30437	Starlink in a Box: A Statistical Evaluation Framework for Testing Congestion Control
+2612.30439	TinyCycle: Time-Series Forecasting in 30 Parameters with Closed-Form Fitting
+2612.30441	FALQON-AMP: Noise Injection for Automatic MXFP8/NVFP4 Mixed-Precision in Fused LoRA
+2612.30442	LOBRE: Transferable Limit Order Book Representations for Low-Data Regimes
+2612.30445	RIGI-1: Hill-Climbing Medicine
+2612.30447	Exploiting Digital Twins for Rain-Aware Resource Allocation in Multi-Band Non-Terrestrial Networks
+2612.30448	PITA: Unified Multimodal Flow Modeling in Raw Pixel Space
+2612.30449	Enrichment of the HEPscore Benchmark by Energy Consumption Assessment
+2612.30451	Modified Constant Scalar Auxiliary Variable (CSAV) Approaches for Gradient Flows: Stability and Error Analysis
+2612.30452	Spec-MK: Fusing the Draft and Target Models of Speculative Decoding in One Persistent MegaKernel
+2612.30454	Look Closer, Segment Better: Query-Guided Visual Token Unfolding
+2612.30455	Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval
+2612.30461	CNS-Adapter: Exploring Cross-View Normal Support in Industrial Anomaly Detection
+2612.30465	Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation
+2612.30466	Tell me about your data Data profiling with EDaM
+2612.30467	Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging
+2612.30473	Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation
+2612.30475	Communication-Efficient Federated Learning via Global Dynamic Projection
+2612.30480	GraftGS: Grafting Gaussians by Shape Inheritance and Color Harmonization for 3D Scene Inpainting
+2612.30481	AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization
+2612.30482	Managing Per-Thread State in C++ Across Threading APIs and Implementations: An Experimental Study and Guidelines
+2612.30484	Adaptive Trustworthy AIoT Digital Twins for Climate-Resilient Railway Infrastructure: Architecture and Controlled Evaluation
+2612.30488	Greedy kernel quadrature: entropy-based rates and optimal convergence of sequential Bayesian quadrature
+2612.30489	Coding Factories: AI-Integrated Development Environments and the Reorganisation of Programming Labour
+2612.30491	Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors
+2612.30492	ADTT: Identifying JavaScript Trackers via Interaction Simulation and Dynamic Taint Tracking
+2612.30496	The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists
+2612.30497	FlashAttention Backward Pass on a NoC-Connected Core Grid
+2612.30503	JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems
+2612.30508	Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models
+2612.30511	Causal Intervention Matters: The Pursuit of Invariant Cues in Single-Domain Generalized Deep Metric Learning
+2612.30512	FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel
+2612.30514	Fitting Conjunctive Queries under Bag Semantics
+2612.30515	Averaging Principles for Central Flows at the Edge of Stability
+2612.30519	Quantum-Inspired Hyperparameter Optimization for Driver Monitoring Models
+2612.30522	Beyond Training the Child: A Scoping Review and Interview Study of Everyday Fairness in Children's Conflict Technologies
+2612.30523	VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding
+2612.30525	R$^2$-Transfer: Evidence-Grounded Verbal Reflection for Cross-City Few-Shot Forecasting
+2612.30526	A Laboratory Model for Studying a Simplified Transformer II
+2612.30528	ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning
+2612.30529	PolicyProbe: Using Robot Policies to Prioritize and Evaluate Explanations of Embodied Skill
+2612.30531	Matrix query languages for graph analytics
+2612.30533	A New Approach of State Parametrization for Data-Driven Output Feedback LQR
+2612.30534	When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques
+2612.30536	Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions
+2612.30538	Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation
+2612.30539	Porting a Production CFD Code from Fortran to C++ Using a Self-Hosted LLM with Bitwise Validation
+2612.30540	Generalized Tensor Factor Networks
+2612.30544	Continual Learning via Activation Modulation
+2612.30545	Physics-Based Multimodal Cardiac Image Synthesis
+2612.30546	InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning
+2612.30547	An interpretable algorithm unrolling network inspired by Laplace norm for fault diagnosis of rotating machinery
+2612.30548	SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits
+2612.30549	What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores
+2612.30550	Dispersion analysis of linearly well-balanced finite-volume schemes for the 2D rotating shallow water equations on the sphere
+2612.30551	Controllable Synthetic Data for Data-Efficient Object Detection
+2612.30558	When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems
+2612.30560	GRASP: Target-Aware Nullspace Selection via Generalized Rayleigh Quotients For Concept Erasure
+2612.30561	Expansion Planning for Self-Reliant Multi-Energy Distribution Networks under Uncertain AI Control Residual Risk
+2612.30564	The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success
+2612.30565	NaviWAM: Coupled World-Action Prediction for Embodied Navigation
+2612.30570	Contextual Credit Diffusion for LLM Post-training
+2612.30572	Learning with Small Data by Transferring Marginal Effects from Large Data
+2612.30573	DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads
+2612.30575	GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering
+2612.30578	UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images
+2612.30579	Learning the Optimized Transformer Structure from Generalized Residual Constrained Training
+2612.30580	ACTS: Controlling Evidence Acquisition Before Writing Questions for Search Agents
+2612.30583	DeeperSWE: Same Repository, Deeper Tasks for Coding Agents
+2612.30585	ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows
+2612.30586	RF-Repair: Evidence-Qualified Soft Installation for WiFi CSI Human Activity Recognition
+2612.30587	Context or Mini-Labels? The Utility and Limits of Unlabeled Text in LLM Classification
+2612.30588	Per-minute Model Predictive Control for Implicit Balancing with Battery Energy Storage Systems
+2612.30589	"I Don't Like That, Show Me Less": Why Adolescent's Attempts to Manage Personalization on Social Media Backfire, and How Design and Policy Can Support Them Better
+2612.30594	GRIT: Geometry-Regularized In-Context Transfer of Character and Camera Motion
+2612.30597	A Transcript Inequality and a Contraction Bound for Undirected Multiple-Unicast Networks
+2612.30598	Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene
+2612.30602	Dormant Agent: Stealthy Cross-Agent Attacks in VLM-Based Multi-Agent Systems via Emotion Steering
+2612.30603	Near-Tight Dynamic Well-Separated Pair Decompositions on Grids and Unit Disk Graphs
+2612.30604	Normative Reasoning from Humans to Vision-Language Models
+2612.30605	An implicit flux-corrected transport method for Richards' equation
+2612.30606	Information-Enhanced Stackelberg Security Games: A Quantitative Information Flow Approach
+2612.30609	An Improved Sum-of-Exponentials Method Based on Weighted Balanced Truncation for Fractional Viscoacoustic Wave Equations
+2612.30611	Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding
+2612.30612	Edge-Aware Constrained Graph Hamiltonian Networks for Chaotic Dynamics Prediction
+2612.30613	Learning a Shared Beam-Pair Subset with Beamforming Gain Guarantees
+2612.30614	Reliability-Aware Contactless Electrocardiogram Monitoring via End-to-End Learning From Raw FMCW Radar Signals
+2612.30615	Time-Varying Propagation Graph Construction for Semantic Model Dissemination
+2612.30616	THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules
+2612.30617	Safety-Message Freshness and Security Under DSRC-Like and C-V2X-Like Impairments
+2612.30622	TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control
+2612.30624	CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training
+2612.30625	Experimental Study of Co- and Counter-Propagating DWDM Penalties on DAS Noise Floor in a Three-ROADM Metro Network
+2612.30626	PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose
+2612.30627	Fast continental scale ice sheet inversion via high-rank Laguerre-Gaussian point spread function Hessian approximation
+2612.30628	From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot
+2612.30630	Solis: Streaming Unified World Models for Robotic Interaction
+2612.30636	Well-Balanced Low-Dissipation Path-Conservative Central-Upwind Schemes for the Saint-Venant System of Shallow Water Equations
+2612.30638	When Medical Attributes Disagree: Testing Query-Specific Visual Judgment in Vision-Language Models
+2612.30639	RPL: Training-Free Packet-Loss Resilience for Stateful Neural Video Codecs via Reference-State Isolation and Causal Control
+2612.30640	Functionality-driven edge centrality in social networks
+2612.30644	A computational framework for automated recurrence plot construction and analysis
+2612.30645	Singleton Bounds and Optimal Stabilizer Constructions for Quantum Rank-Metric Codes
+2612.30646	PSWS: Learning Predictive Semantic World State for Multimodal Understanding
+2612.30647	Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation
+2612.30648	Teaching Concurrent Algorithms with Lincheck and IntelliJ IDEA
+2612.30649	Compile-Time Loading Calibration for Tall ReRAM Crossbars with 2-Bit Block-Scaled Weights
+2612.30651	Local Incompatibility of Entropy Rates for Hidden Markov Models under Embeddings
+2612.30652	Not All Fakes Are Equal: Grading AI-Generated Image Detection by Content Sensitivity
+2612.30655	AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation
+2612.30657	Agentic Proofreading for Live-Cell Microscopy Tracking
+2612.30658	CombiCast: Human-in-the-Loop Multi-Agent Decision Support for Combination-Therapy Partner Selection
+2612.30659	Can Action-Free Vision Mislead World-Action Models?
+2612.30663	Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging
+2612.30664	A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning
+2612.30665	REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials
+2612.30668	Off-the-Shelf CLIP and DINOv2 Embeddings for Ocular Age and Gender Estimation
+2612.30670	Learning to Resist Poisoned Memories: An Empirical Analysis
+2612.30675	No Coding Advantage Implies no No-signaling Advantage
+2612.30676	Diversity, Multiplexing, and Sensing: A Fundamental Tradeoff in Integrated Sensing and Communications
+2612.30678	PICS: a billion-scale 3D point cloud dataset of synthetic indoor environments
+2612.30682	Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs
+2612.30683	Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs
+2612.30684	OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos
+2612.30686	Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models
+2612.30689	Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation
+2612.30691	Automatic Die Studies Benchmark
+2612.30693	Learning Dynamics for Feedback-Aware Recursive Self-Improvement
+2612.30694	Adaptive Data Analysis Beyond the Privacy Barrier
+2612.30695	DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification
+2612.30697	Canaries in the Harness: Investigating Instruction Compliance in Coding Agents
+2612.30698	When Does Grammar Help Quantum Natural Language Processing? A Controlled Study of Hindi Sentiment and Negation
+2612.30700	EFX Allocations of Chores for Three Agents with Cost Matrices of Rank at Most Two
+2612.30702	Layer-wise Client Geometry for Personalized Federated Learning
+2612.30703	MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM
+2612.30706	HOLA-DISAC: A Hybrid Optimization and Learning Approach for Distributed Integrated Sensing and Communication
+2612.30707	EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation
+2612.30708	TypeBridge: Bridging Electrode Geometry and Temporal Dynamics for Continuous sEMG Typing Across Users
+2612.30709	Conversational Commitments as Lexical Priors for Gender Judgments in Large Audio-Language Models
+2612.30710	Baton: Cross-Model Cache Reuse for Hybrid Language Models
+2612.30711	Approximation Barriers for Directed Steiner Tree, Santa Claus, and Unrelated Machine Makespan
+2612.30714	Evaluation of LLMs from a Preparation for Teacher Recruitment
+2612.30715	Community Alignment for AI Community Note Writing
+2612.30716	Black-box and grey-box models for wastewater inflow time series forecasting
+2612.30717	Perceived Role Fidelity of LLM-Generated Internal Family Systems-Inspired Inner-Part Utterances
+2612.30718	Assessing Environmental and Sustainability-Related Responses in Large Language Models
+2612.30720	Linear Token Unlearning: A Zero-Dependency Framework for Multimodal LLM Unlearning
+2612.30721	Breaking the Dependency Wall: Scaling Agent Swarms via Speculative Execution
+2612.30726	LLM2VM: Constrained Distillation of LLM Recommenders into Value Models
+2612.30729	Map-Consistent $k$-Clustering
+2612.30736	Bayesian Inference for Block-Regularized Cross-Validation: Model Evaluation and Selection in Text Learning
+2612.30737	Towards Achieving Incentive Guarantees for Proof-of-Stake BFT Consensus
+2612.30741	A Tiny Head Is All You Need: Quality Estimation Head for Frozen LLMs
+2612.30743	Full Parameter Extraction on Multilayer Transformers with Discrete Token-ID Inputs
+2612.30744	Caesura: SLO-Aware Prefill Scheduling with Release-Aware Rollout for Bursty Traffic
+2612.30745	SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding
+2612.30746	SimPhysQA: Evidence-Bound Language Annotation of Physical Simulations for Grounded Scientific Question Answering
+2612.30747	BiasBreakers@CC-MMD 2026: Token-Level Graph Reasoning for Single-Culture Misogynous Meme Detection
+2612.30748	AI-Generated Academic Texts: Authorship, Autonomy, and Emerging Epistemic Challenges
+2612.30751	An Analysis of National AI Strategies in Africa
+2612.30753	Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments
+2612.30754	Joint Admission Control and Embedding for Stochastic Virtual Network Requests
+2612.30756	SensitiveLLMs: Privacy and Bias Control using NER applied to AI Recruitment
+2612.30758	WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention
+2612.30760	EditForensics: Detection and Extraction of Edits in LLMs
+2612.30761	Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence
+2612.30762	Garbage In, Generated Insight Out? Why LLM-Based Visualization Needs Data Management
+2612.30763	A Single Label is All You Need: Density-based Label Propagation on Vision Transformer Embeddings
+2612.30764	What if We All Just Submit the Transcripts? Provenance and Auditability for AI-Native Research Processes
+2612.30765	Counting Stable Matchings: One-Sided Entropy and Sharp Stable-Pair Bounds
+2612.30767	Federated learning backdoor attack detection with persistence diagram
+2612.30768	Extending SFS Scholarships to Community Colleges: Experiences with a New Pathway
+2612.30770	Grounding Partner Intent in Physical Outcomes for Cooperative Robot Support
+2612.30771	When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization
+2612.30772	The Responsible XAI Framework: Operationalizing Justice Assumptions in the Technical Design and Evaluation of Explainable AI (XAI)
+2612.30774	AnnotateLLM: A Web Application Tool for LLM-based Text Annotation
+2612.30777	Pl@ntDINO: Learning from Crowdsourced Plant Images at Global Scale
+2612.30779	Anchoring Meaning, Controlling Linguistic Realization: Healthy-Control Mixing for Wernicke-Associated Transcript Generation
+2612.30787	A GTFS Ontology: Dual-Profiled OWL 2 DL and OWL 2 RL Representations of the General Transit Feed Specification
+2612.30791	Rectifying Class-Agnostic Supervision for Open-Vocabulary 3D Occupancy Prediction
+2612.30793	Obligo: Serving Hybrid LLM Agents via Recovery Obligations
+2612.30795	Recovery guarantees for the Koopman operator in terms of $n$-widths
+2612.30797	DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents
+2612.30799	DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents
+2612.30801	Does Regret Matching Converge in Potential Games?
+2612.30808	Minimum Information for Bounded Regret: Greedy Maximum-Likelihood Learning with Deterministic Feedback
+2612.30809	The Primal Pathwidth ETH
+2612.30813	IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code
+2612.30814	Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Wheeled Equipment
+2612.30816	Two generic constructions for optimal binary linear complementary pairs via Griesmer codes
+2612.30820	CorticAll: A Universal Intracortical Decoder For Communication BCIs
+2612.30822	RestoreSteer: Adaptive Flow Control for Faithful Image Restoration
+2612.30823	Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference
+2612.30824	Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning
+2612.30825	AgenttackBench: Multi-Host Long-Horizon Penetration Benchmark
+2612.30826	Full characterization of empirical coordination in the finite-blocklength regime\iffull---Extended version
+2612.30827	A Wrong Turn in Addition: Generation, Routing, and Correction of Arithmetic Errors in LLMs
+2612.30828	Embodied Services: A Critical Review of Commitments, Computation, and Verification in Physical Space
+2612.30830	Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation
+2612.30831	When Less Generalizes Better: Walking Speed, Motion Representations and Clinical Meaning in Cross-Cohort Gait Grading
+2612.30832	Res-JEPA: Residual Prediction for Latent World Modeling
+2612.30833	From Correlation to Causation in Educational Data Analysis: What Each Step Can and Cannot Tell Us
+2612.30834	ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing
+2612.30835	A mazing swarm transports a payload to target using embodied and decentralized interactions
+2612.30840	An operator iteration method based on neural networks for solving elliptic problems to machine precision
+2612.30841	EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding
+2612.30844	Measured quantum attack kernels on superconducting processors: a pre-registered prediction study and its pairing with code-level cryptographic inventories
+2612.30845	The Cluster Count Conundrum: A Systematic Benchmark and Best Practices Guide for Determining the Number of Clusters
+2612.30847	SphereSplint: Fuse the Signal, Not the Noise, for $360^\circ$ Panorama Generation
+2612.30851	TrieDecision: A Hierarchically Decoupled Architecture for Open-Set Multimodal Decisions
+2612.30852	ViSPaC: Visual Spatial Pose Codec for Camera-Controlled Video Generation
+2612.30853	Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking
+2612.30854	Two consecutive coalition announcements can do more than one
+2612.30856	Privacy Analysis of Smart Security Cameras on Android and iOS Platforms
+2612.30857	PIONEER: Panoramic Imagined Occupancy-guided Active Mapping for Efficient Aerial Exploration
+2612.30861	Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation
+2612.30865	Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use
+2612.30866	Drifting and Merging: The Dynamics of LLM Degeneration
+2612.30867	Influence of the neural network architecture on the computation of SUPG stabilization parameters
+2612.30868	The Principal-Agent Problem in Language Models: Small White-Box LMs Audit Black-Box LMs
+2612.30871	Shallow-Wide Fine-Tuning for Continual Learning with Pre-Trained Models
+2612.30876	SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency
+2612.30878	Residual-Correction Training for Finite Basis Physics-Informed Neural Networks (RC-FBPINNs): Parametric Helmholtz Problems with Perfectly Matched Layers
+2612.30879	Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs
+2612.30881	NOMA-Assisted Adaptive Semantic Communication for Multimodal UAV Edge Computing in Low-Altitude 3D Urban Networks
+2612.30883	Formal Assurance Case Semantics
+2612.30884	Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support
+2612.30890	A four-branch contrastive learning framework for metabolite identification from tandem mass spectra
+2612.30896	AIEHalide: Compiling Halide to Spatial NPU Dataflow with Constrained Autoscheduling
+2612.30897	SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination
+2612.30902	Can large language models assess how well behaviour change techniques are delivered? Proof-of-concept study of exercise coaching transcripts
+2612.30903	Computing Near-Optimal Auctions with Linear-Size Menus
+2612.30904	Beyond the HUD: A Multimodal Pilot Study of Player Immersion in Video Games
+2612.30905	HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction
+2612.30909	SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation
+2612.30913	The Parametricity Axiom
+2612.30914	Toward LLM-PROMs: Reconstructing Standardized Vision Health Questionnaire Scores from Open-Ended Human-AI Dialogues
+2612.30915	An Improved Algorithm for the Submodular Welfare Problem with Demand Queries
+2612.30916	On the Geometry of Dimensionality Reduction
+2612.30917	Beyond AI for Software Engineering: When Agent Skills Leave the Codebase
+2612.30924	Language Differences in Large Language Model Responses to Personality Assessment using Situational Judgment Tests: Evidence for partial cross-language consistency of ChatGPT using a Situational Judgement Test (SJT) to measure personality
+2612.30927	AION: Agentic Intent-Driven Orchestration for AI-Native 6G
+2612.30928	Universally Optimal CONGEST Broadcast
+2612.30929	Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization
+2612.30932	On the Time and Energy Optimality Trade-offs in Zero Vibration Input Shaping Design Problems
+2612.30933	Musical Concepts in the Latent Space of Symbolic Music LLMs
+2612.30934	GLOO: Hyperparameter-Free Regularization via Geometric Leave-One-Out and Layer-Wise Renormalization Group
+2612.30935	EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding
+2612.30937	Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction
+2612.30940	Simple Baselines for Action Recognition Under Visual Detail Loss: Training, Capacity, and Fusion
+2612.30943	Likelihood Learning via Measurement Plug-and-Play for Inverse Problems
+2612.30946	CoTWatch: Activation Oracles as Chain-of-Thought Monitors
+2612.30947	Inspectable Control for Structure-Preserving Software Regeneration
+2612.30950	SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding
+2612.30951	3-Colorability of Graphs of Diameter 2 in Quasi-Polynomial Time via PAC List Learning
+2612.30952	UREA: Read Like a Chemist, Commit Like a Compiler
+2612.30953	Lagrangian Neural Fields: Mesh-Agnostic Riemannian Learning of Infinite-Dimensional Lagrangian Dynamics
+2612.30958	Computing the Action of Matrix Functions
+2612.30959	Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization
+2612.30960	The linear sampling method for random sources in elasticity
+2612.30962	Which Function First? Evaluating Code LLMs for Pre-Confirmation Security Review Prioritisation
+2612.30968	Full Rank and the Cost of Ordering Set-Multilinear Branching Programs
+2612.30969	hudini: Recovering da Vinci Xi System State from the Heads-Up Display in Surgical Video
+2612.30970	Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning
+2612.30972	ReFactor: Reflection-Augmented Agentic Video Generation
+2612.30974	Closing the AI Trust Gap: An End-to-End Framework for Human-Centred Evaluation and Assurance
+2612.30975	Obviously Strategyproof Binary Allocation: the Power of Two Directions
+2612.30977	Reduced order models for hydroelasticity problems on very large floating structures
+2612.30986	Automatic Transliteration of Aljamiado (Spanish Ajami) Historical Documents
+2612.30987	One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates
+2612.30988	LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information
+2612.30989	MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment
+2612.30992	Better Approximation algorithms for the Unit-supply Generalized Bin Covering Problem
+2612.30995	Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models
+2612.30997	iPFN: Prior-Fitted Networks for Individualized and Average Causal Effect Estimation under Network Interference
+2612.30999	Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters
+2612.31001	Performance- and Memory-Aware GPU Acceleration of HEALPix Spherical Convolution
+2612.31005	Exact, Batch-Invariant and Fast Test-Time Query Optimization for Late-Interaction Retrieval
+2612.31009	Where Should Observations Enter? Dual-Path Integration for Continuing Sensing with Recurrent Gaussian States
+2612.31010	Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains
+2612.31011	FAHA-SR: A Frequency-Aware Hybrid Attention Framework For Efficient Image Super-Resolution
+2612.31014	Challenging the Limits of Reliable CNN Classification for a Hidden Long-Range Order
+2612.31016	Incoherent Feedback: Eliminating Residual-Stream Massive Activations in Orthogonalized Pretraining
+2612.31017	How Do Stories Influence Online Conversations?
+2612.31018	Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning
+2612.31020	MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents
+2612.31022	Underwater Uncertainty: A Multi-Annotator Image Dataset for Benthic Habitat Classification
+2612.31025	Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview
+2612.31026	A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2
+2612.31027	PG-SB: Benchmarking Schema Discovery for Property Graphs
+2612.31028	Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News
+2612.31029	A Competitive Mean Absolute Error Does Not Demonstrate Localization: Control Protocol and Benchmarks for Sensor-Agnostic Underwater Acoustic Localization With Prior-Data Fitted Networks
+2612.31030	Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression
+2612.31031	Language Model Adaptation for the French Defense Domain
+2612.31039	A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation and Dispatch for Wholesale Markets
+2612.31040	Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data
+2612.31045	A Generalization of Siegel's Lemma with an Application to Point Placement
+2612.31046	Diagnosing Medical Domain Adaptation in Vision-Language Models via Partial Information Decomposition
+2612.31051	State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions
+2612.31055	NP-completeness of Tiling Simply Connected Regions with Three Rectangles
+2612.31059	ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback
+2612.31063	DARTCache: Dual-Stage Temporal Reuse Planning for Efficient Inversion-Based Editing
+2612.31065	Think Smarter, Focus Wisely: Adaptive Cognitive Allocation for LLM Reasoning
+2612.31068	From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation
+2612.31071	Open-Vocabulary Oriented Object Detection in Remote Sensing Imagery via Consistency-Guided Incomplete Annotation Handling
+2612.31074	Silent Self-Stabilizing Low Treedepth Coloring
+2612.31077	Multiple frozen encoders with language nuisance projection and supervised contrastive alignment for cross-lingual face-voice association
+2612.31079	StyleRecall: Long-Term Appearance Consistency for Rendered Video Stylization
+2612.31081	Governed Generation Compared Against High-Quality Instructional Materials: An Expert Test of Grade 6 Mathematics Lessons
+2612.31082	Physiological world models need an explicit model of observation
+2612.31084	One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes
+2612.31089	ProvMem: An Authority-to-Commit Monitor for Persistent-Memory LLM Agents
+2612.31092	GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text
+2612.31093	Exact Local Sampling from Coupling Independence
+2612.31094	Small fine-tuned language models can be used to infer hidden personal information from people
+2612.31098	Fast INR Training by NTK Preconditioning without the NTK
+2612.31099	KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling
+2612.31103	Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference
+2612.31105	Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving
+2612.31106	A Deterministic EPTAS for Maximum Clique on Disk and Unit-Ball Graphs
+2612.31107	SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing
+2612.31108	Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining
+2612.31111	Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding
+2612.31112	The Query Complexity of Point Placement on the Line
+2612.31115	Procedural 3D Alien Skeleton Design and an Exploratory Evolutionary Game-Theory Model
+2612.31117	Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator
+2612.31118	Content or Position? How Task Sharing Changes State Tracking Inside Language Models
+2612.31121	Pólya Grammars
+2612.31122	External Knowledge Augmented Anomaly Detection
+2612.31123	A scalable architecture for learning economic world models
+2612.31126	A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge
+2612.31127	CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions
+2612.31129	When Privacy Notices Matter: Investigating the Impact of Timing and Frequency on the Salience of iOS App Privacy Notices
+2612.31130	Self-Encoding Interactive-Handshake Languages on Single-Tape Universal Nondeterministic Machines
+2612.31135	CLASP: Elastic Shape Clustering of Closed Curves
+2612.31136	Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics
+2612.31137	Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction
+2612.31139	PolyClone: Probe-Anchored Multi-Domain Model Extraction
+2612.31142	Evidence-Guided Scientific Agents for Molecular Photophysics
+2612.31144	Certified Taps: Private White-Box Monitoring for Agentic Supply Chains
+2612.31145	GFC: Geometry-First Corruption for Generative Imitation Learning
+2612.31146	FlashTransducer: Memory-Efficient RNN-T with IO Awareness
+2612.31148	Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book
+2612.31152	Villanova-2B: European Open Multilingual and Multimodal Language Models
+2612.31155	Capacity-Cost Duality for General Channels in Continuous Time Under Temporally Non-Uniform Maximum-Cost Constraints
+2612.31159	Précis: Data-Plane Monitoring of Prefix-Level Performance Problems
+2612.31162	State Lower Bounds for Population Protocols
+2612.31167	SFRUNet: Stream Function Reconstruction U-Net for Efficient Tool Path Planning on B-spline Surfaces
+2612.31169	Thaw: A Continuous-Time World for Cooperative AI Research
+2612.31170	Easy Scaling with Batched Transformers
+2612.31172	Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents
+2612.31173	Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment
+2612.31175	Converging Evidence for AI's Role in Reshaping Empirical Research Practices
+2612.31179	Connected tree decomposition(s): Parameterized complexity and algorithmic applications
+2612.31181	Scheduling Independent Tasks on a Platform only Supplied by Solar Panels and a Battery
+2612.31185	Hidden Transform Reuse as a Risk Factor for Multi-Exposure Face Template Linkage
+2612.31188	Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance
+2612.31190	Recognizable Picture Languages Are Closed under Iterated Horizontal and Vertical Concatenation
+2612.31191	Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers
+2612.31204	Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts
+2612.31206	LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions
+2612.31216	Coverage Illusion: Measuring Android TLS Instrumentation Gaps
+2612.31221	jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities
+2612.31228	Refusal Does Not Reliably Generalize When Models Are Embodied
+2612.31236	SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators
+2612.31237	Discovery of Adversarial Endgame Chess Positions
+2612.31238	Learned wait predictions at battery swap stations: online updating helps riders while nightly retraining harms them
+2612.31242	A near-linear $(1+ε)$-approximation for MVC in Congest
+2612.31243	From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration
+2612.31244	LARVAE: Lightweight Aligned Residual Variational Autoencoders
+2612.31255	WebSfM: photogrammetry in a browser tab
+2612.31262	PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?
+2612.31264	Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models
+2612.31265	Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?
+2612.31268	Reproducing A007764 and Extending Two Hamiltonian Sequences: An Out-of-Core Frontier Sweep with an Integrity Layer
+2612.31275	QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding
+2612.31276	A Note on Lossless Online Rounding for Unit-Job Reservations
+2612.31277	Constant-MMS allocations with subadditive valuations
+2612.31278	A Black-box Test for Assessing Concept Learning in LLMs
+2612.31279	From Script to Speech: Contrast-Preserving Grapheme-to-Phoneme Frontends and Text-to-Speech for Six Languages of Nepal
+2612.31283	Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds
+2612.31287	Disability-Conditioned Demographic Drift: Intersectional Stereotyping and Algorithmic Erasure in Text-to-Image Generative Models
+2612.31290	Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning
+2612.31293	Not All Texts Are Equally Hard: Propagating Text-Specific Classification Error with a Frontier-Model Silver Standard
+2612.31296	Zone-wise Free-Form Deformation and Orthogonal Autoencoders for Local Reduced-Order Modelling of Multi-Zone Parametrised Geometries: A Kernel Ridge Regression Comparison
+2612.31303	FennecLens: Open Estimation of Age, Sex, Height and Weight from CT
+2612.31306	IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling
+2612.31308	IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication
+2612.31309	Can Misalignment Spiral out of Control in AI Agent Teams?
+2612.31310	Spot: Coupled Document and Affinity Diagram Views for Inductive Qualitative Data Analysis, with or without AI
+2612.31313	DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints
+2612.31316	FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires
+2612.31328	SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions
+2612.31333	FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones
+2612.31335	One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall
+2612.31336	Design Debt in Neural Retrieval: Encoders Should Read Like BM25
+2612.31345	AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
+2612.31348	Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts
+2612.31350	Tracing Semantic Table Annotations at Scale with MammoTab 2026
+2612.31352	A 2/3 Kraft Bound and Redundancy Guarantees for Binary Fix-Free Codes
+2612.31356	Optimal Sequential Calibration
+2612.31358	4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)
+2612.31359	Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+2612.31360	WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
+2612.31361	CaRP: Confidence and Reliability in Parsing
+2612.31362	Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges
+2612.31363	Delta3R: Delta Memory for Streaming 3D Reconstruction
+2612.29687	L1-Regularized Logistic Regression and Conditional Mutual Information for Candidate Parent Selection in the K2 Algorithm
+2612.30031	ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models
+2612.30058	Reflected Fenchel-Young Conformal Calibration for Decision-Aware Contextual Robust Optimization
+2612.30107	When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation
+2612.30340	Post-Processing Guarantees for Classification under Linear-Fractional Performance Metrics
+2612.30402	Consistent Hub Community Detection in Ultra-sparse Preferential-Attachment Networks
+2612.30443	BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs
+2612.30696	The information cost of depth in random ReLU networks
+2612.30701	A Bias-Variance Perspective on Diffusion Models and Flow Matching
+2612.30829	Score Learning for Riemannian Diffusion Models via Malliavin Calculus
